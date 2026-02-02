@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">LinkedIn</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+    <string name="avatar">User avatar</string>
+    <string name="post_author">Author</string>
+    <string name="post_date">Date</string>
+    <string name="post_content">Post content</string>
+    <string name="start_post">Start your post</string>
+    <string name="post_content_hint">Add content</string>
+    <string name="add_image">Add image</string>
 </resources>
